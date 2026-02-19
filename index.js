@@ -9,8 +9,10 @@ const app = express();
 const server = http.createServer(app);
 
 // Socket.io setup
+const VERCEL_URL = 'https://full-stack-aptitude-learning-testin-three.vercel.app';
 const allowedOrigins = [
     process.env.CLIENT_URL,
+    VERCEL_URL,
     'http://localhost:5173',
 ].filter(Boolean);
 
